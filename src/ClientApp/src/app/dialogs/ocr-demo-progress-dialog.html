@@ -1,0 +1,13 @@
+<div class="modal-header">
+  <h4 class="modal-title" localizationId="ocrRecognintionProgressTitle">OCR recogniton progress</h4>
+</div>
+<div class="modal-body modal-dialog-body">
+  <div class="modalDialogBodyContent">
+    <div id="recognitionDescription" localizationId="recognitionStartedText"></div>
+    <div id="recognitionProgress" class="progress-bar vsui-progressBar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+  </div>
+</div>
+<div class="modal-footer">
+  <button type="button" class="btn btn-outline-dark" (click)="closeDialog()" localizationId="cancelButtonText">Cancel</button>
+</div>
+
